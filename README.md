@@ -1,5 +1,17 @@
 # FREYA Mars Exploration Lab
 
+**Governing baseline: FREYA Mission Pitch (12-10), December 10, 2026.** The source pitch remains unchanged.
+
+- [Live current lab](https://freya-revision-4.mifecoinc.chatgpt.site/)
+- [December 10 branch and requirement reconciliation](website/documents/FREYA_December_10_Master_Reconciliation.md)
+- [Current conceptual 12-vial OpenSCAD](website/documents/FREYA_December_10_Probe_Concept.scad)
+- The November 27–28 chip/isotope proposals and the earlier website snapshot are retained for historical reference, not as current flight design.
+
+---
+
+## Historical repository snapshot
+
+
 Published release: Sites version 40 · 19 November 2026.
 
 - [Live FREYA website](https://freya-revision-4.mifecoinc.chatgpt.site)
@@ -20,3 +32,4 @@ Revision 8 release: 3D-style mission visualization with automatic release zoom a
 This is a preliminary concept simulator. Mission timing and engineering screens are illustrative, not calibrated flight predictions or hardware qualification.
 
 Validation: six Node checks pass, including numeric control bounds, link distance scaling, mass/power response, and report links. Browser verification confirms jump-to-release and automatic close-up.
+
